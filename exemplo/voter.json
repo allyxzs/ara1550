@@ -1,0 +1,14 @@
+{
+  "birth_date": "1998-04-12",
+  "reference_date": "2026-12-18",
+  "registered": true,
+  "moved_recently": true,
+  "documents": [
+    "photo_id",
+    "proof_of_address"
+  ],
+  "polling_place_known": false,
+  "distance_km": 3.2,
+  "transport": "bus",
+  "queue_minutes_estimate": 25
+}
